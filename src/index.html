@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Omkar Kumar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Omkar Kumar</div>
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="hero-content">
+        <img src="assets/profile.jpg" class="profile">
+        <div>
+            <h1>Hello, I'm <span>Omkar Kumar</span></h1>
+            <h2><span id="typing"></span></h2>
+            <p class="hero-summary">
+                B.Tech Computer Science student (2022–2026) with strong fundamentals in
+                Java, Object-Oriented Programming, and Data Structures & Algorithms.
+                Passionate about backend systems, REST APIs, and scalable application development.
+            </p>
+            <a href="#projects" class="btn">Explore Projects</a>
+        </div>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section hidden">
+    <div class="about-grid">
+        <div>
+            <h2>Profile Summary</h2>
+            <p>
+                Motivated Computer Science undergraduate with hands-on experience in
+                Java development, REST API design, and responsive web interfaces.
+                Skilled in OOP principles, HTTP protocols, and JSON data handling.
+                Actively involved in seminars and technical workshops to enhance practical knowledge.
+                Seeking a fresher role in software engineering to contribute to real-world applications.
+            </p>
+        </div>
+        <div class="about-card">
+            <h3>Education</h3>
+            <p><strong>LNCT University</strong></p>
+            <p>B.Tech – Computer Science (2022–2026)</p>
+            <p>CGPA: 7.35</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section hidden">
+    <h2>Technical Skills</h2>
+
+    <div class="skills-grid">
+        <div class="skill-card">Java</div>
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">OOP</div>
+        <div class="skill-card">Data Structures</div>
+        <div class="skill-card">Algorithms</div>
+        <div class="skill-card">REST API</div>
+        <div class="skill-card">HTTP</div>
+        <div class="skill-card">JSON</div>
+        <div class="skill-card">Postman</div>
+        <div class="skill-card">VS Code</div>
+        <div class="skill-card">IntelliJ IDEA</div>
+        <div class="skill-card">Git/GitHub</div>
+    </div>
+</section>
+
+<!-- PROJECTS (same modal functionality works) -->
+<section id="projects" class="section hidden">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card" onclick="openModal('campus')">
+            <h3>Campus Event & Meeting Scheduler</h3>
+            <p>Java, REST, HTML, CSS</p>
+        </div>
+
+        <div class="project-card" onclick="openModal('library')">
+            <h3>Library Management API</h3>
+            <p>Java, REST, JSON</p>
+        </div>
+
+        <div class="project-card" onclick="openModal('portfolio')">
+            <h3>Personal Portfolio Website</h3>
+            <p>HTML, CSS</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section id="activities" class="section hidden">
+    <h2>Activities & Involvement</h2>
+
+    <div class="activities-grid">
+        <div class="activity-card">
+            Actively participated in college seminars and technical workshops.
+        </div>
+
+        <div class="activity-card">
+            Engaged in collaborative learning projects and coding practice sessions.
+        </div>
+
+        <div class="activity-card">
+            Regularly practice Data Structures & Algorithms for problem-solving improvement.
+        </div>
+    </div>
+</section>
+
+<!-- STRENGTHS -->
+<section class="section hidden">
+    <h2>Strengths</h2>
+
+    <div class="skills-grid">
+        <div class="skill-card">Problem Solving</div>
+        <div class="skill-card">Analytical Thinking</div>
+        <div class="skill-card">Team Collaboration</div>
+        <div class="skill-card">Time Management</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section hidden">
+    <div class="contact-flex">
+        <h2>Contact</h2>
+        <p>Email: anuragkrkashyap01@gmail.com</p>
+        <p>Location: Bhopal, Madhya Pradesh</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Omkar Kumar
+</footer>
+
+<!-- MODAL (keep same as before) -->
+<div class="modal" id="projectModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+    </div>
+</div>
+
+</body>
+</html>
